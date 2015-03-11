@@ -7,7 +7,7 @@ Parameters:
 * Windows Firewall State: Change the **Windows Firewall** State. Options: Enable or Disable
 * IE ESC State: Change the **Internet Explorer Enhanced Security Configuration** State. Options: Enable or Disable.
 * Remote Desktop State: Change the **Remote Desktop State** State. Options: Enable or Disable.
-* Chocolatey State: Install (Enable) or Uninstall (Disable) Chocolatey.
+* Chocolatey State: Install (Enable) or Uninstall (Disable) **Chocolatey**.
 
 Notes:
 
