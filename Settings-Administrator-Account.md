@@ -11,8 +11,8 @@ Notes:
 
 ### Example:
 
-`"Administrator Account" : {`
-
-`"New Admin Password":"Passw0rd2014"`
-
-`}`
+```
+"Administrator Account" : {
+   "New Admin Password":"Passw0rd2014"
+}
+```
