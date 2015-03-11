@@ -15,22 +15,15 @@ Notes:
 
 ### Example:
 
-`"Configure Windows Features" : {`
-
-`"Install Feature":"GPMC",`
-
-`"Install Feature":"AS-NET-FRAMEWORK",`
-
-`"Install Feature":"RDS-RD-SERVER",`
-
-`"Install Feature":"Desktop-Experience",`
-
-`"Windows Firewall State":"Disable",`
-
-`"IE ESC State":"Disable",`
-
-`"Remote Desktop State":"Enable",`
-
-`"Chocolatey State":"Enable"`
-
-`}`
+```
+"Configure Windows Features" : {
+   "Install Feature":"GPMC",
+   "Install Feature":"AS-NET-FRAMEWORK",
+   "Install Feature":"RDS-RD-SERVER",
+   "Install Feature":"Desktop-Experience",
+   "Windows Firewall State":"Disable",
+   "IE ESC State":"Disable",
+   "Remote Desktop State":"Enable",
+   "Chocolatey State":"Enable"
+}
+```
