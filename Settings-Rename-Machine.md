@@ -4,7 +4,9 @@ Parameters:
 
 * New Machine Name: new computer name.
 
-**NOTE:** The machine is going to reboot automatically after this step is completed.
+Notes:
+
+* The machine is going to reboot automatically after this step is completed.
 
 ### Example:
 
