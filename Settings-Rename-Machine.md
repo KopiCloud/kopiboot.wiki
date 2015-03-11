@@ -10,8 +10,8 @@ Notes:
 
 ### Example:
 
-`"Rename Machine" : {`
-
-`"New Machine Name":"kopitest02"`
-
-`}`
+```
+"Rename Machine" : {
+   "New Machine Name":"kopitest02"
+}
+```
