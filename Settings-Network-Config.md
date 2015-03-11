@@ -1,5 +1,6 @@
-## Settings Network Config
-Set fixed IP Address. Parameters:
+### Set fixed IP Address. 
+
+Parameters:
 
 * IP  Address: valid IP Address v4
 * Subnet: valid network IP v4 Subnet 
