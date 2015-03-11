@@ -8,12 +8,10 @@ Parameters:
 
 ### Example:
 
-`"DNS Config" : {`
-
-`"Use DHCP for DNS":"False",`
-
-`"Preferred DNS Server":"192.168.0.133",`
-
-`"Alternate DNS Server":"192.168.0.30"`
-
-`}`
+```
+"DNS Config" : {
+"Use DHCP for DNS":"False",
+"Preferred DNS Server":"192.168.0.133",
+"Alternate DNS Server":"192.168.0.30"
+}
+```
