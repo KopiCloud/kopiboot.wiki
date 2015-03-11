@@ -1,9 +1,9 @@
 ## Settings Network Config
-## Set fixed IP Address.
+Set fixed IP Address. Parameters:
 
-IP Address: valid IP Address v4
-Subnet: valid network IP v4 Subnet 
-Gateway: valid network IP v4 Gateway
+* IP  Address: valid IP Address v4
+* Subnet: valid network IP v4 Subnet 
+* Gateway: valid network IP v4 Gateway
 
 ### Example:
 
