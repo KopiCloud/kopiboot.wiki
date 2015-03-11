@@ -1,4 +1,6 @@
-Changes the local Windows Administrator account password. Parameters:
+### Changes the local Windows Administrator account password. 
+
+Parameters:
 
 * New Admin Password
 
