@@ -13,12 +13,10 @@ Notes:
 
 ### Example:
 
-`"Active Directory" : {`
-
-`"AD Domain Name":"ctxdev.local",`
-
-`"AD User":"CitrixAdmin",`
-
-`"AD Password":"Passw0rd"`
-
-`}`
+```
+"Active Directory" : {
+   "AD Domain Name":"ctxdev.local",
+   "AD User":"CitrixAdmin",
+   "AD Password":"Passw0rd"
+}
+```
