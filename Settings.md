@@ -2,7 +2,7 @@
 
 Parameters:
 
-* New Machine Name: new machine name.
+* New Machine Name: new computer name.
 
 ### Example:
 
