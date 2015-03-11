@@ -7,8 +7,8 @@ Set fixed IP Address. Parameters:
 
 ### Example:
 
-"Network Config" : {
-"IP Address":"192.168.0.212",
-"Subnet":"255.255.255.0",
-"Gateway":"192.168.0.1"
-}
+`"Network Config" : {`
+`"IP Address":"192.168.0.212",`
+`"Subnet":"255.255.255.0",`
+`"Gateway":"192.168.0.1"`
+`}`
